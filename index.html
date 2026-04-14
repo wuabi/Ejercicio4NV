@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <title>Sistema de Alquiler de Habitaciones</title>
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <h1 id="titulo">Registro de Clientes</h1>
+
+            <div class="formulario">
+
+                <div class="campo">
+                    <label for="txtNombre">Nombre del Cliente: </label>
+                    <input type="text" id="txtNombre" placeholder="Ingrese el nombre del cliente">
+                </div>
+
+                <div class="campo">
+                <label>Tipo de Habitacion: </label>
+                
+                <select id="txtHabitacion">
+                    <option value="">Seleccione el Tipo</option>
+                    <option value="Simple">Simple</option>
+                    <option value="Doble">Doble</option>
+                    <option value="Suite">Suite</option>
+                </select><br><br>
+            </div>
+
+                <div class="campo">
+                    <label for="txtCantidadDia">Dias de estadia: </label>
+                    <input type="number" id="txtCantidadDia" placeholder="Ingrese la cantidad de dias de estadia">
+                </div>
+
+                <div class="campo boton">
+                    <button id="btnAgregar">Agregar Cliente</button>
+                </div>
+
+            </div>
+
+            <p id="mensaje" class="mensaje"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Lista de Clientes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nombre del cliente</th>
+                        <th>Tipo de Habitacion</th>
+                        <th>Dias de estadia</th>
+                        <th>Tarifa por dia</th>
+                        <th>Subtotal</th>
+                        <th>Impuesto</th>
+                        <th>Total a pagar</th>
+                    </tr>
+                </thead>
+
+                <tbody id="detalleCliente"></tbody>
+            </table>
+
+        </div>
+
+        <div class="card resumen">
+
+            <p><strong>Total de clientes registrados: </strong> <span id="lblTotalC">0</span></p>
+            <p><strong>Total recaudado: </strong> <span id="lblTotalR">0</span></p>
+            <p><strong>Tipo de habitacion mas solicitado: </strong> <span id="lblMasSoli">0</span></p>
+
+        </div>
+
+        <script src="renderer.js"></script>
+    </body>
+
+</html>
